@@ -31,7 +31,7 @@
     @media(max-width:900px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.top{flex-direction:column}.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.shell{padding:20px 14px}.fields,.metrics,.summary-strip,.package-grid,.benefit-grid{grid-template-columns:1fr}.benefit:nth-child(odd){border-right:0}.inline{grid-template-columns:1fr 110px}.card{padding:17px}.actions{flex-wrap:wrap}.hero-main strong{font-size:32px}}
   </style>
   <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="labor.css?v=20261208-4">
+  <link rel="stylesheet" href="labor.css?v=20261208-5">
 </head>
 <body>
 <div class="shell">
@@ -76,7 +76,7 @@
         <div class="input-group"><h3>本季度交付耗时</h3><div class="fields"><div class="field"><label for="laborKnowledge">知识库准备 h/新客户</label><input id="laborKnowledge" type="number" min="0" step="0.25"></div><div class="field"><label for="laborPrompt">Prompt审核 h/新客户</label><input id="laborPrompt" type="number" min="0" step="0.25"></div><div class="field"><label for="laborGeo">GEO技术审核 h/客户服务期</label><input id="laborGeo" type="number" min="0" step="0.25"></div><div class="field"><label for="laborArticle">核验文章 h/篇</label><input id="laborArticle" type="number" min="0" step="0.25"></div><div class="field"><label for="laborReview">内容策略／审核修改 h/篇</label><input id="laborReview" type="number" min="0" step="0.25"></div><div class="field"><label for="laborReport">人工月报 h/份</label><input id="laborReport" type="number" min="0" step="0.25"></div></div></div>
         <div class="input-group" id="laborPartnerGroup"><h3>陪跑团队耗时</h3><div class="fields"><div class="field"><label for="laborPartnerKnowledge">知识库准备 h/新客户</label><input id="laborPartnerKnowledge" type="number" min="0" step="0.25"></div><div class="field"><label for="laborPartnerPrompt">Prompt审核 h/新客户</label><input id="laborPartnerPrompt" type="number" min="0" step="0.25"></div></div></div>
         <details class="parameter-panel"><summary>人员与成本参数</summary><div class="fields"><div class="field"><label for="laborDayRate">正式运营成本 元/天</label><input id="laborDayRate" type="number" min="0" step="1"></div><div class="field"><label for="laborInternRate">实习生成本 元/天</label><input id="laborInternRate" type="number" min="0" step="1"></div><div class="field"><label for="laborPartnerRate">陪跑人工成本 元/天</label><input id="laborPartnerRate" type="number" min="0" step="1"></div><div class="field"><label for="laborStaffLimit">正式运营最多人数</label><input id="laborStaffLimit" type="number" min="0" step="1"></div><div class="field"><label for="laborWorkdays">每月工作天数</label><input id="laborWorkdays" type="number" min="1" step="1"></div><div class="field"><label for="laborHoursDay">每天工作小时</label><input id="laborHoursDay" type="number" min="1" step="0.5"></div><div class="field wide"><label for="laborUtilization">交付可用比例 %</label><input id="laborUtilization" type="number" min="1" max="100" step="1"></div></div></details>
-        <section class="labor-annual" aria-labelledby="laborAnnualTitle"><h3 id="laborAnnualTitle">全年汇总</h3><div id="laborAnnual"></div></section>
+        <section class="labor-annual" aria-labelledby="laborAnnualTitle" hidden><h3 id="laborAnnualTitle">全年汇总</h3><div id="laborAnnual"></div></section>
         <div class="error" id="laborError" role="alert"></div>
       </section>
     </div>
@@ -237,6 +237,6 @@ $('rulesBtn').addEventListener('click',()=>{rules();$('rulesDialog').showModal()
 $('packagesBtn').addEventListener('click',()=>{packageOverview();$('packagesDialog').showModal()});$('closePackages').addEventListener('click',()=>$('packagesDialog').close());$('packagesDialog').addEventListener('click',e=>{if(e.target===$('packagesDialog'))$('packagesDialog').close()});
 $('packagesContent').addEventListener('click',e=>{const btn=e.target.closest('[data-load]');if(!btn)return;const key=btn.dataset.load;if(presets[key]){activeSaved.agent=null;syncSavedActions();const current=read(aid),keys=['sampleUnit','promptUnit','brandCollectUnit','keywordGenUnit','keywordScoreUnit','competitorUnit','marketUnit','serverAnnual','customers'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...A,...rates,...presets[key]});$('agentPreset').value=key;$('saveName').value='';baseline.agent=read(aid);showTab('agent')}else if(opsPresets[key]){activeSaved.ops=null;syncSavedActions();const current=read(oid),keys=['dayRate','hoursPerDay','knowledgeHours','promptHours','geoHours','articleHours','reviewHours','reportHours'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...O,...rates,...opsPresets[key]});$('opsPreset').value=key;$('saveOpsName').value='';baseline.ops=read(oid);showTab('ops')}$('packagesDialog').close();window.scrollTo({top:0,behavior:'smooth'})});
 </script>
-<script src="labor.js?v=20261208-4"></script><script src="labor-plan.js?v=20261208-4"></script>
+<script src="labor.js?v=20261208-5"></script><script src="labor-plan.js?v=20261208-5"></script>
 </body>
 </html>
