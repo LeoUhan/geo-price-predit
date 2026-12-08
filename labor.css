@@ -11,3 +11,4 @@ body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active 
 #laborInputs .save-status:empty{display:none}
 #laborInputs .save-row{margin-top:13px}
 @media(max-width:560px){.labor-staff-grid{grid-template-columns:1fr}#laborResult .metrics{grid-template-columns:1fr 1fr}#laborResult .metric:last-child{grid-column:1/-1}}
+.labor-old-count{margin-top:14px;padding:12px 14px;border-radius:10px;background:#f0f7f5;color:#315a58;font-size:14px;font-weight:650}
