@@ -74,3 +74,6 @@ body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active 
 #laborInputs .labor-annual-totals,#laborInputs .labor-annual-people{grid-template-columns:repeat(2,minmax(0,1fr))}
 #laborInputs .labor-annual-totals>div:last-child,#laborInputs .labor-annual-people>div:last-child{grid-column:1/-1}
 @media(max-width:560px){.labor-annual-totals{grid-template-columns:1fr}.labor-annual-table .detail{min-width:420px}}
+body.fusion-active #laborInputs .labor-annual{display:none}
+body.fusion-active #costResult,body.fusion-active #laborResult{grid-column:2}
+body.fusion-active #opsInputs,body.fusion-active #laborInputs{grid-column:1}
