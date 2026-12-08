@@ -1,0 +1,13 @@
+[hidden]{display:none!important}
+body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active #rulesBtn{display:none}
+#laborInputs .input-group:first-of-type{margin-top:0;padding-top:0;border-top:0}
+#laborInputs .parameter-panel{margin-top:25px}
+#laborInputs .parameter-panel .fields{padding-top:8px}
+#laborResult .benefits{margin-top:22px}
+.labor-staff-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.labor-staff-grid>div{padding:17px 18px;border:1px solid #e0ebed;border-radius:12px;background:#f7faf9}
+.labor-staff-grid span,.labor-staff-grid small{display:block;color:#698092;font-size:13px}
+.labor-staff-grid strong{display:block;margin:7px 0;color:#193f4c;font-size:23px}
+#laborInputs .save-status:empty{display:none}
+#laborInputs .save-row{margin-top:13px}
+@media(max-width:560px){.labor-staff-grid{grid-template-columns:1fr}#laborResult .metrics{grid-template-columns:1fr 1fr}#laborResult .metric:last-child{grid-column:1/-1}}
