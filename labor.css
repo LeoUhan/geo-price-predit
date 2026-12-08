@@ -12,10 +12,23 @@ body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active 
 #laborInputs .save-row{margin-top:13px}
 @media(max-width:560px){.labor-staff-grid{grid-template-columns:1fr}#laborResult .metrics{grid-template-columns:1fr 1fr}#laborResult .metric:last-child{grid-column:1/-1}}
 .labor-old-count{margin-top:14px;padding:12px 14px;border-radius:10px;background:#f0f7f5;color:#315a58;font-size:14px;font-weight:650}
-.labor-quarters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:1px 0 13px}
+.labor-quarters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:1px 0 13px}
 .labor-quarters button,.labor-modes button{min-height:47px;border:1px solid #d8e5e9;border-radius:11px;background:#f8fbfc;color:#365569;font:inherit;font-weight:700;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
 .labor-quarters button:hover,.labor-modes button:hover{border-color:#70b6a6;background:#f1faf7}
 .labor-quarters button.is-selected{background:#173d4d;border-color:#173d4d;color:white}
+.labor-quarters [data-labor-year]{min-height:47px;border:1px solid #d8e5e9;border-radius:11px;background:#f8fbfc;color:#365569;font:inherit;font-weight:700;cursor:pointer}
+.labor-quarters [data-labor-year].is-selected{background:#173d4d;border-color:#173d4d;color:white}
+.labor-plan-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.labor-plan-modes button{padding:11px;border:1px solid #d8e5e9;border-radius:10px;background:#f8fbfc;color:#365569;font:inherit;font-weight:700;cursor:pointer}
+.labor-plan-modes button.is-selected{background:#e4f5ee;border-color:#42af8e;color:#126b57}
+.labor-plan-head,.labor-plan-row{display:grid;grid-template-columns:minmax(95px,1.4fr) repeat(4,minmax(36px,1fr));gap:6px;align-items:center}
+.labor-plan-head{margin-bottom:7px;color:#718697;font-size:12px;font-weight:700;text-align:center}
+.labor-plan-head span:first-child{text-align:left}
+.labor-plan-row{margin-bottom:10px}
+.labor-plan-row input{box-sizing:border-box;min-width:0;width:100%;height:43px;padding:5px;border:1px solid #cbdce4;border-radius:9px;text-align:center;font:inherit;font-weight:700}
+.labor-plan-duration{display:flex;align-items:center;gap:3px;color:#3b5969;font-size:13px}
+.labor-plan-duration input{max-width:65px}
+.labor-plan-duration button{border:0;background:transparent;color:#b34b54;font-size:19px;cursor:pointer;padding:0 2px}
 .labor-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .labor-modes button.is-selected{background:#e4f5ee;border-color:#42af8e;color:#126b57;box-shadow:inset 0 0 0 1px #42af8e}
 .labor-quarters button:focus-visible,.labor-modes button:focus-visible{outline:3px solid #76c7b1;outline-offset:2px}
@@ -57,4 +70,7 @@ body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active 
 .labor-annual-people span,.labor-annual-people small{color:#617a82;font-size:12px}
 .labor-annual-people strong{margin-top:4px;color:#126b57;font-size:18px}
 .labor-annual-table{overflow-x:auto}
+#laborInputs .labor-annual-table{display:none}
+#laborInputs .labor-annual-totals,#laborInputs .labor-annual-people{grid-template-columns:repeat(2,minmax(0,1fr))}
+#laborInputs .labor-annual-totals>div:last-child,#laborInputs .labor-annual-people>div:last-child{grid-column:1/-1}
 @media(max-width:560px){.labor-annual-totals{grid-template-columns:1fr}.labor-annual-table .detail{min-width:420px}}
