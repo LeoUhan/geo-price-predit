@@ -44,11 +44,17 @@ body.labor-active #packagesBtn,body.labor-active #baselineBtn,body.labor-active 
 .labor-custom-extra-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;color:#29495c}
 .labor-custom-extra-head button{padding:5px 10px;font-size:12px}
 .labor-add{margin-top:7px;width:100%}
-.labor-annual{margin-top:16px}
+.labor-annual{margin-top:22px;padding-top:20px;border-top:1px solid #e3eaee}
+.labor-annual h3{margin:0 0 14px;color:#234356}
 .labor-annual-totals{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
 .labor-annual-totals>div{padding:15px;border:1px solid #e1e9ee;border-radius:12px;background:#f7faf9}
 .labor-annual-totals span,.labor-annual-totals strong{display:block}
 .labor-annual-totals span{font-size:13px;color:#6a8090}
 .labor-annual-totals strong{margin-top:7px;color:#174252;font-size:20px}
+.labor-annual-people{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}
+.labor-annual-people>div{padding:12px;border-radius:10px;background:#edf6f3}
+.labor-annual-people span,.labor-annual-people strong,.labor-annual-people small{display:block}
+.labor-annual-people span,.labor-annual-people small{color:#617a82;font-size:12px}
+.labor-annual-people strong{margin-top:4px;color:#126b57;font-size:18px}
 .labor-annual-table{overflow-x:auto}
 @media(max-width:560px){.labor-annual-totals{grid-template-columns:1fr}.labor-annual-table .detail{min-width:420px}}
