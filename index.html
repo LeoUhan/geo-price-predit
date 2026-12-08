@@ -31,7 +31,7 @@
     @media(max-width:900px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.top{flex-direction:column}.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.shell{padding:20px 14px}.fields,.metrics,.summary-strip,.package-grid,.benefit-grid{grid-template-columns:1fr}.benefit:nth-child(odd){border-right:0}.inline{grid-template-columns:1fr 110px}.card{padding:17px}.actions{flex-wrap:wrap}.hero-main strong{font-size:32px}}
   </style>
   <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="labor.css?v=20261208-6">
+  <link rel="stylesheet" href="labor.css?v=20261208-7">
 </head>
 <body>
 <div class="shell">
@@ -237,6 +237,6 @@ $('rulesBtn').addEventListener('click',()=>{rules();$('rulesDialog').showModal()
 $('packagesBtn').addEventListener('click',()=>{packageOverview();$('packagesDialog').showModal()});$('closePackages').addEventListener('click',()=>$('packagesDialog').close());$('packagesDialog').addEventListener('click',e=>{if(e.target===$('packagesDialog'))$('packagesDialog').close()});
 $('packagesContent').addEventListener('click',e=>{const btn=e.target.closest('[data-load]');if(!btn)return;const key=btn.dataset.load;if(presets[key]){activeSaved.agent=null;syncSavedActions();const current=read(aid),keys=['sampleUnit','promptUnit','brandCollectUnit','keywordGenUnit','keywordScoreUnit','competitorUnit','marketUnit','serverAnnual','customers'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...A,...rates,...presets[key]});$('agentPreset').value=key;$('saveName').value='';baseline.agent=read(aid);showTab('agent')}else if(opsPresets[key]){activeSaved.ops=null;syncSavedActions();const current=read(oid),keys=['dayRate','hoursPerDay','knowledgeHours','promptHours','geoHours','articleHours','reviewHours','reportHours'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...O,...rates,...opsPresets[key]});$('opsPreset').value=key;$('saveOpsName').value='';baseline.ops=read(oid);showTab('ops')}$('packagesDialog').close();window.scrollTo({top:0,behavior:'smooth'})});
 </script>
-<script src="labor.js?v=20261208-6"></script><script src="labor-plan.js?v=20261208-6"></script><script src="fusion.js?v=20261208-1"></script>
+<script src="labor.js?v=20261208-7"></script><script src="labor-plan.js?v=20261208-7"></script><script src="fusion.js?v=20261208-1"></script>
 </body>
 </html>
