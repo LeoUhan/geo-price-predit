@@ -1,7 +1,9 @@
 // Shared monthly delivery model for the labor and combined package modules.
+function staffingMonthlyCounts(count){const base=Math.floor(count/3),remainder=count%3;return [0,1,2].map(i=>base+(i<remainder?1:0))}
+function staffingBatches(cohorts){return cohorts.flatMap(c=>staffingMonthlyCounts(c.count).map((count,i)=>({...c,count,start:c.start+i}))).filter(c=>c.count>0)}
 function staffingCalc({cohorts,quarter,configs,parameters}){
  const start=quarter*3,end=start+3,p=parameters,available=p.laborWorkdays*p.laborHoursDay*p.laborUtilization/100;
- const batches=cohorts.flatMap(c=>[0,1,2].map(offset=>({...c,count:c.count/3,start:c.start+offset})));
+ const batches=staffingBatches(cohorts);
  const active=batches.filter(c=>c.start<end&&c.start+c.months>start);
  const newCount=active.filter(c=>c.start>=start).reduce((s,c)=>s+c.count,0),oldCount=active.filter(c=>c.start<start).reduce((s,c)=>s+c.count,0);
  const monthly=[];let firstTime=0,partnerFirst=0,geo=0,articles=0,reviews=0,reports=0;
