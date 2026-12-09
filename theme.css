@@ -25,6 +25,11 @@ h2 { color: #172f42; font-size: 21px; font-weight: 740; letter-spacing: -.02em; 
 h3 { color: #20394b; }
 .sub { color: #b8d0d8; font-size: 14px; line-height: 1.5; }
 .actions { flex-wrap: wrap; justify-content: flex-end; gap: 9px; }
+.top-tools { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.draft-links { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px 18px; }
+.draft-links button { border: 0; padding: 0; background: transparent; color: #a9c7ce; font-size: 13px; line-height: 1.4; }
+.draft-links button:hover, .draft-links button.active { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.draft-links button:focus-visible { outline: 2px solid #76c7b1; outline-offset: 4px; border-radius: 2px; }
 .btn {
   min-height: 39px;
   padding: 9px 15px;
@@ -185,6 +190,8 @@ dialog::backdrop { background: #0c2534a3; backdrop-filter: blur(3px); }
   .top { min-height: 0; padding: 22px 20px; margin-bottom: 14px; border-radius: 18px; }
   h1 { font-size: 29px; }
   .actions { justify-content: flex-start; }
+  .top-tools { align-items: flex-start; }
+  .draft-links { justify-content: flex-start; }
   .top .btn { min-height: 36px; padding: 8px 11px; font-size: 13px; }
   .tabs { display: flex; margin-bottom: 14px; }
   .tabs .btn { flex: 1; padding-inline: 10px; }
