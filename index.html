@@ -32,10 +32,11 @@
   </style>
   <link rel="stylesheet" href="theme.css?v=20261209-1">
   <link rel="stylesheet" href="labor.css?v=20261209-3">
+  <link rel="stylesheet" href="compare.css?v=20261209-2">
 </head>
 <body>
 <div class="shell">
-  <header class="top"><div><h1>GEO 成本测算</h1><p class="sub">先看套餐总览，再按需要调整权益与交付量</p></div><div class="top-tools"><div class="draft-links" aria-label="草稿版工具"><button type="button" data-tab="ops">GEO专家服务（草稿版）</button><button type="button" data-tab="labor">人工成本（草稿版）</button></div><div class="actions"><button class="btn primary" id="packagesBtn">查看套餐总览</button><button class="btn" id="baselineBtn">设为对比基准</button><button class="btn" id="rulesBtn">成本规则</button></div></div></header>
+  <header class="top"><div><h1>GEO 成本测算</h1><p class="sub">先看套餐总览，再按需要调整权益与交付量</p></div><div class="top-tools"><div class="draft-links" aria-label="草稿版工具"><button type="button" data-tab="ops">GEO专家服务（草稿版）</button><button type="button" data-tab="labor">人工成本（草稿版）</button></div><div class="actions"><button class="btn primary" id="packagesBtn">查看套餐总览</button><button class="btn" id="baselineBtn">套餐对比</button><button class="btn" id="rulesBtn">成本规则</button></div></div></header>
   <nav class="tabs" aria-label="测算类别"><button class="btn active" data-tab="agent">GEO Agent</button><button class="btn" data-tab="fusion">GEO专家服务</button></nav>
   <div class="grid">
     <div>
@@ -237,6 +238,6 @@ $('rulesBtn').addEventListener('click',()=>{rules();$('rulesDialog').showModal()
 $('packagesBtn').addEventListener('click',()=>{packageOverview();$('packagesDialog').showModal()});$('closePackages').addEventListener('click',()=>$('packagesDialog').close());$('packagesDialog').addEventListener('click',e=>{if(e.target===$('packagesDialog'))$('packagesDialog').close()});
 $('packagesContent').addEventListener('click',e=>{const btn=e.target.closest('[data-load]');if(!btn)return;const key=btn.dataset.load;if(presets[key]){activeSaved.agent=null;syncSavedActions();const current=read(aid),keys=['sampleUnit','promptUnit','brandCollectUnit','keywordGenUnit','keywordScoreUnit','competitorUnit','marketUnit','serverAnnual','customers'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...A,...rates,...presets[key]});$('agentPreset').value=key;$('saveName').value='';baseline.agent=read(aid);showTab('agent')}else if(opsPresets[key]){activeSaved.ops=null;syncSavedActions();const current=read(oid),keys=['dayRate','hoursPerDay','knowledgeHours','promptHours','geoHours','articleHours','reviewHours','reportHours'],rates=Object.fromEntries(keys.map(k=>[k,current[k]]));write({...O,...rates,...opsPresets[key]});$('opsPreset').value=key;$('saveOpsName').value='';baseline.ops=read(oid);showTab('ops')}$('packagesDialog').close();window.scrollTo({top:0,behavior:'smooth'})});
 </script>
-<script src="staffing.js?v=20261209-3"></script><script src="labor.js?v=20261209-5"></script><script src="labor-plan.js?v=20261209-4"></script><script src="fusion.js?v=20261209-13"></script>
+<script src="staffing.js?v=20261209-3"></script><script src="labor.js?v=20261209-5"></script><script src="labor-plan.js?v=20261209-4"></script><script src="fusion.js?v=20261209-15"></script><script src="compare.js?v=20261209-4"></script>
 </body>
 </html>
