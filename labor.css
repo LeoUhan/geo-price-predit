@@ -83,3 +83,6 @@ body.fusion-view #fusionPane{grid-column:1;grid-row:1}
 body.fusion-view #fusionResult{grid-column:2;grid-row:1;min-width:0}
 .fusion-row input::-webkit-inner-spin-button,.fusion-row input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 @media(max-width:900px){body.fusion-view #fusionResult{grid-column:1;grid-row:2}.fusion-cohort-head,.fusion-row{grid-template-columns:minmax(120px,1.5fr) repeat(4,minmax(36px,1fr));gap:5px}.fusion-row input{padding:5px}}
+.fusion-selection{padding:16px;background:#f4f8f8;border:1px solid #dce9e8;border-radius:14px;display:grid;gap:16px;margin-bottom:20px}
+.fusion-selection .labor-quarters{margin-bottom:0}
+#fusionHoursInputs h3{margin:15px 0 10px}
