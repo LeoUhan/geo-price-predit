@@ -1,5 +1,5 @@
 (function(){
- const packages=[{key:'freeStart',name:'赠送·起步版',months:2,articles:10,reviews:2,reports:2,prompts:10},{key:'freeGrowth',name:'赠送·增长版',months:2,articles:20,reviews:4,reports:2,prompts:20},{key:'freeGlobal',name:'赠送·全球版',months:2,articles:30,reviews:6,reports:2,prompts:30},{key:'three',name:'标准代运营·3个月',months:3,articles:30,reviews:20,reports:3,prompts:0},{key:'six',name:'标准代运营·6个月',months:6,articles:60,reviews:40,reports:6,prompts:0}];
+ const packages=[{key:'freeStart',name:'赠送·起步版',months:2,articles:10,reviews:2,reports:2,prompts:30},{key:'freeGrowth',name:'赠送·增长版',months:2,articles:20,reviews:4,reports:2,prompts:30},{key:'freeGlobal',name:'赠送·全球版',months:2,articles:30,reviews:6,reports:2,prompts:30},{key:'three',name:'标准代运营·3个月',months:3,articles:30,reviews:20,reports:3,prompts:30},{key:'six',name:'标准代运营·6个月',months:6,articles:60,reviews:40,reports:6,prompts:30}];
  let quarter='q1',selectedPackage='three';const counts=Object.fromEntries(packages.map(p=>[p.key,[25,50,17,100].slice()]));
  const tabs=document.querySelector('.tabs');tabs.querySelector('[data-tab=fusion]').textContent='季度套餐与人工';
  const grid=document.querySelector('.grid');const pane=document.createElement('section');pane.id='fusionPane';pane.className='card';pane.hidden=true;pane.style.gridColumn='1';pane.style.gridRow='1';grid.prepend(pane);
