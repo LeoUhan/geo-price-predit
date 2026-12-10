@@ -8,6 +8,7 @@
 .public-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .public-overview-card{border:1px solid #dce7e9;border-radius:17px;overflow:hidden;background:#fff}
 .public-overview-card-head{min-height:82px;padding:18px 19px;background:#f3f9f8}
+.public-overview-type{display:block;margin-bottom:8px;color:#427d77;font-size:12px;font-weight:750;letter-spacing:.04em}
 .public-overview-card-head h4{font-size:19px;color:#193d4b;margin:0}
 .public-overview-specs{padding:6px 19px 14px}
 .public-overview-spec{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #edf2f2;padding:10px 0;font-size:13px;line-height:1.45}
