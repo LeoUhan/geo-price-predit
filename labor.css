@@ -1,5 +1,6 @@
 [hidden]{display:none!important}
 body.labor-active:not(.fusion-view) #packagesBtn,body.labor-active:not(.fusion-view) #baselineBtn,body.labor-active:not(.fusion-view) #rulesBtn{display:none}
+body.labor-active:not(.fusion-view) #publicPackagesBtn{display:none}
 #laborInputs .input-group:first-of-type{margin-top:0;padding-top:0;border-top:0}
 #laborInputs .parameter-panel{margin-top:25px}
 #laborInputs .parameter-panel .fields{padding-top:8px}
