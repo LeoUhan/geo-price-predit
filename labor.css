@@ -90,3 +90,7 @@ body.fusion-view #fusionResult{grid-column:2;grid-row:1;min-width:0}
 
 .fusion-customer{border-top:1px solid #dce9e8;padding-top:17px}
 .fusion-customer h3{margin:0 0 14px;font-size:15px;color:#244755}
+
+.recommended-quote{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:14px 0 19px;padding:17px 19px;border:1px solid #bfe6d7;border-radius:13px;background:#eaf8f2;color:#275d52}
+.recommended-quote span{font-size:13px;font-weight:650}.recommended-quote strong{font-size:19px;color:#087253;text-align:right}
+@media(max-width:560px){.recommended-quote{display:block}.recommended-quote strong{display:block;margin-top:8px;text-align:left}}
