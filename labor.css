@@ -90,6 +90,25 @@ body.fusion-view #fusionResult{grid-column:2;grid-row:1;min-width:0}
 
 .fusion-customer{border-top:1px solid #dce9e8;padding-top:17px}
 .fusion-customer h3{margin:0 0 14px;font-size:15px;color:#244755}
+.fusion-addon-panel{margin:22px 0;padding:18px;border:1px solid #dce9e8;border-radius:14px;background:#f7faf9}
+.fusion-addon-panel h3{margin:0 0 15px;font-size:16px;color:#244755}
+.fusion-addon-row{padding:13px 0;border-top:1px solid #e0eaea}
+.fusion-addon-row strong{display:block;margin-bottom:10px;font-size:13px;color:#244755}
+.fusion-addon-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.fusion-addon-row label{display:block;min-width:0}
+.fusion-addon-row label span{display:block;margin-bottom:5px;color:#6d8495;font-size:11px}
+.fusion-addon-row input{width:100%;min-width:0;padding:9px 10px;border:1px solid #cddfdf;border-radius:8px;background:#fff;color:#203c4c;font:inherit;font-size:13px}
+.fusion-addon-hint{margin:12px 0 0;color:#68808d;font-size:12px}
+.fusion-addon-error{margin:10px 0 0;color:#a6503f;font-size:12px}
+.fusion-addon-error:empty{display:none}
+.fusion-addon-result{margin:18px 0 22px;padding-top:3px;border-top:1px solid #e3ebed}
+.fusion-addon-table{overflow-x:auto}
+.fusion-addon-table .detail{min-width:680px}
+.fusion-addon-totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}
+.fusion-addon-totals>div{padding:13px;border:1px solid #dce9e8;border-radius:10px;background:#f7faf9}
+.fusion-addon-totals span{display:block;color:#6d8495;font-size:12px}
+.fusion-addon-totals strong{display:block;margin-top:6px;color:#214356;font-size:16px}
+@media(max-width:560px){.fusion-addon-totals{grid-template-columns:1fr}}
 
 .recommended-quote{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:14px 0 19px;padding:17px 19px;border:1px solid #bfe6d7;border-radius:13px;background:#eaf8f2;color:#275d52}
 .recommended-quote span{font-size:13px;font-weight:650}.recommended-quote strong{font-size:19px;color:#087253;text-align:right}
